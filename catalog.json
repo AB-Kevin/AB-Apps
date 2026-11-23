@@ -75,6 +75,17 @@
       "icon": "build/icon.png",
       "dataFolder": "MemberManager",
       "classes": ["manager", "employee", "contractor"]
+    },
+    {
+      "id": "almsmanager",
+      "name": "AlmsManager",
+      "description": "Track alms requests and approvals, the quarterly checks and invoice write-offs they need, and each year's review.",
+      "repo": "AB-Kevin/AlmsManager",
+      "appId": "org.anabaptistbrotherhood.almsmanager",
+      "productName": "AlmsManager",
+      "icon": "build/icon.png",
+      "dataFolder": "AlmsManager",
+      "classes": ["manager"]
     }
   ]
 }
