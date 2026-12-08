@@ -180,6 +180,7 @@ git push --follow-tags  # or run `git config push.followTags true` once, then pl
 The release appears on the repository's **Releases** page a few minutes later as `ABApps-Setup-X.Y.Z.exe` with a `latest.yml` beside it. AB Apps checks for a new version of itself when it opens and shows **AB Apps update available** in the header; **Settings** has **Check for updates**.
 
 - The installer installs for the current Windows account without asking any questions, then opens AB Apps.
+- It also installs the Poppins font family (`build/fonts`, SIL Open Font License) for that account, so Word and other programs can use it (`build/installer.nsh`). A Poppins style already installed for all users, or already in the account's fonts folder, is left as it is. Uninstalling AB Apps keeps the fonts.
 - The installer isn't code-signed, so Windows SmartScreen shows "Windows protected your PC" the first time it runs. Choose **More info**, then **Run anyway**.
 
 | Path | What's there |
